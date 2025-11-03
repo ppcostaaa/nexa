@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA | Seu Carrinho</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="index.html" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar produtos, marcas e muito mais...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entre ou Cadastre-se</a>
+                    <a href="./carrinho.html" class="cart-btn active"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="produtos.html">Categorias <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="index.html#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="index.html#novidades">Lançamentos</a></li>
+                        <li><a href="index.html#mais-vendidos">Mais Vendidos</a></li>
+                        <li><a href="sobre.html">Sobre a NEXA</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-page-main">
+        <section class="cart-content-wrapper">
+            <div class="container cart-layout">
+
+                <div class="cart-items-list">
+                    <h1>Seu Carrinho NEXA (3 itens)</h1>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="./whey.jpg" alt="Whey Protein">
+                        </div>
+                        <div class="item-details">
+                            <h3>Whey Protein Isolate - 900g (Chocolate)</h3>
+                            <p class="item-info">Tamanho: Único | Marca: PowerFit</p>
+                            <p class="delivery-status"><i class="fas fa-truck"></i> Entrega Rápida: 3-5 dias úteis</p>
+                            <button class="remove-item-btn"><i class="fas fa-trash-alt"></i> Remover</button>
+                        </div>
+                        <div class="item-quantity-price">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus-btn">-</button>
+                                <input type="number" value="1" min="1" class="qty-input">
+                                <button class="qty-btn plus-btn">+</button>
+                            </div>
+                            <p class="item-price">R$ 150,00</p>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="./tenikslçeve.webp" alt="Tênis Esportivo">
+                        </div>
+                        <div class="item-details">
+                            <h3>Tênis de Performance Ultraleve</h3>
+                            <p class="item-info">Tamanho: 42 | Cor: Laranja/Preto</p>
+                            <p class="delivery-status"><i class="fas fa-truck"></i> Entrega Padrão: 5-7 dias úteis</p>
+                            <button class="remove-item-btn"><i class="fas fa-trash-alt"></i> Remover</button>
+                        </div>
+                        <div class="item-quantity-price">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus-btn">-</button>
+                                <input type="number" value="1" min="1" class="qty-input">
+                                <button class="qty-btn plus-btn">+</button>
+                            </div>
+                            <p class="item-price">R$ 299,90</p>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="./baixados.webp" alt="Kit Faixas">
+                        </div>
+                        <div class="item-details">
+                            <h3>Kit de Faixas de Resistência PRO</h3>
+                            <p class="item-info">Força: Média-Alta | Marca: SportTech</p>
+                            <p class="delivery-status"><i class="fas fa-truck"></i> **Frete Grátis**</p>
+                            <button class="remove-item-btn"><i class="fas fa-trash-alt"></i> Remover</button>
+                        </div>
+                        <div class="item-quantity-price">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus-btn">-</button>
+                                <input type="number" value="2" min="1" class="qty-input">
+                                <button class="qty-btn plus-btn">+</button>
+                            </div>
+                            <p class="item-price">R$ 179,80</p>
+                        </div>
+                    </div>
+
+                    <div class="continue-shopping">
+                        <a href="produtos.html"><i class="fas fa-arrow-left"></i> Continuar Comprando</a>
+                    </div>
+                </div>
+
+                <div class="cart-summary-sidebar">
+                    <div class="summary-card">
+                        <h2>Resumo do Pedido</h2>
+                        <div class="summary-detail">
+                            <span>Subtotal (3 itens)</span>
+                            <span id="subtotal-value">R$ 629,70</span>
+                        </div>
+                        <div class="summary-detail">
+                            <span>Frete</span>
+                            <span class="shipping-value">R$ 25,00</span>
+                        </div>
+                        <div class="summary-detail total-line">
+                            <strong>Total (impostos incl.)</strong>
+                            <strong id="total-value" class="total-price">R$ 654,70</strong>
+                        </div>
+
+                        <button class="call-to-action-btn checkout-btn">FINALIZAR COMPRA</button>
+
+                        <div class="payment-options">
+                            <p>Pague em até **10x de R$ 65,47** sem juros</p>
+                            <img src="./formas_de_pagamentos_480x480.webp" alt="Formas de Pagamento">
+                        </div>
+                    </div>
+
+                    <div class="coupon-card">
+                        <h3>Cupom de Desconto</h3>
+                        <div class="coupon-input">
+                            <input type="text" placeholder="Digite seu cupom">
+                            <button>Aplicar</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>Sobre a NEXA</h3>
+                <p>A NEXA é sua parceira de confiança no mundo fitness. Oferecemos produtos de alta qualidade para
+                    impulsionar seu desempenho e bem-estar.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Atendimento</h3>
+                <ul>
+                    <li><a href="#">Política de Troca e Devolução</a></li>
+                    <li><a href="#">FAQ - Perguntas Frequentes</a></li>
+                    <li><a href="#">Rastrear meu Pedido</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Nossa História</a></li>
+                    <li><a href="#">Seja um Parceiro</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> contato@nexagroup.com</p>
+                <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Fitness, 123 - São Paulo</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXA GROUP | Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Login ou Crie sua Conta</h2>
+            <form class="login-form">
+                <label for="user-email">Email:</label>
+                <input type="email" id="user-email" name="user-email" required>
+                <label for="user-password">Senha:</label>
+                <input type="password" id="user-password" name="user-password" required>
+                <button type="submit" class="submit-btn">Entrar</button>
+                <p class="signup-link">Não tem uma conta? <a href="#">Cadastre-se</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

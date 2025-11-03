@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA | Termogênicos: Energia e Queima Máxima</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body class="clean-page-body">
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="index.html" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar termogênicos e energia...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entrar</a>
+                    <a href="carrinho.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="produtos.html" class="active-nav">Categorias <i
+                                    class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="index.html#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="index.html#novidades">Lançamentos</a></li>
+                        <li><a href="index.html#mais-vendidos">Mais Vendidos</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="category-page-main termogenicos-main">
+        <section class="category-hero-banner termogenicos-banner-basic">
+            <div class="container">
+                <div class="banner-content">
+                    <p class="tagline">QUEIME MAIS. FOQUE MAIS.</p>
+                    <h1>TERMOGÊNICOS: ATIVE SEU MÁXIMO POTENCIAL.</h1>
+                    <p>Fórmulas de alta performance para acelerar o metabolismo, aumentar a energia e garantir a queima
+                        eficiente de calorias.</p>
+                    <a href="#catalogo" class="call-to-action-btn primary-cta-btn">VER FÓRMULAS E ENERGIA</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="value-proposition-section performance-panel">
+            <div class="container performance-grid">
+
+                <div class="indicator-card primary-border">
+                    <i class="fas fa-tachometer-alt primary-icon"></i>
+                    <h3>Aceleração MÉTABÓLICA</h3>
+                    <p>Ativa o metabolismo em repouso e maximiza a queima de calorias, usando a gordura como combustível
+                        primário.</p>
+                    <span class="metric-tag">UP TO 30% BOOST</span>
+                </div>
+
+                <div class="indicator-card secondary-border">
+                    <i class="fas fa-brain primary-icon"></i>
+                    <h3>Foco NEURAL</h3>
+                    <p>Melhora a clareza mental e a conexão neuromuscular. Elimine a distração e treine com precisão
+                        cirúrgica.</p>
+                    <span class="metric-tag">+CLAREZA & RESISTÊNCIA</span>
+                </div>
+
+                <div class="indicator-card tertiary-border">
+                    <i class="fas fa-battery-full primary-icon"></i>
+                    <h3>Liberação GRADUAL</h3>
+                    <p>Tecnologia de liberação temporal. Garante energia limpa e sustentada, sem o temido "crash"
+                        pós-treino.</p>
+                    <span class="metric-tag">8H POWER RIDE</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="product-catalog-section" id="catalogo">
+            <div class="container">
+                <h2>O Catálogo de Energia NEXA</h2>
+                <div class="product-grid category-grid">
+
+                    <div class="product-card">
+                        <span class="badge primary-badge">EXTREMO</span>
+                        <img src="./blac mac.webp" alt="Termogênico Black Max">
+                        <h3>Black Max - Ultra Concentrado</h3>
+                        <p class="product-desc-short">O mais potente da NEXA. Para quem busca performance máxima.</p>
+                        <p class="price">R$ 179,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="601"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge secondary-badge">MAIS VENDIDO</span>
+                        <img src="./fire bosster.webp" alt="Termogênico Fire Boost">
+                        <h3>Fire Boost - Queima Sustentada</h3>
+                        <p class="product-desc-short">Equilíbrio perfeito entre energia e queima. Uso diário
+                            recomendado.</p>
+                        <p class="price">R$ 129,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="602"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./cafeina.webp" alt="Cafeína Pura">
+                        <h3>Cafeína 200mg (120 Caps)</h3>
+                        <p class="product-desc-short">Energia pura e concentrada para treinos e estudo. Sem aditivos.
+                        </p>
+                        <p class="price">R$ 69,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="603"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./natu.png" alt="Diurético">
+                        <h3>Diurético Natural Cleanse - Zero Cafeína</h3>
+                        <p class="product-desc-short">Reduz o inchaço e a retenção hídrica com extratos de chás e ervas.
+                        </p>
+                        <p class="price">R$ 95,00</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="604"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./lcarn.png" alt="L-Carnitina">
+                        <h3>L-Carnitina 2000mg</h3>
+                        <p class="product-desc-short">Auxilia a transformar gordura armazenada em energia. Sabor Limão.
+                        </p>
+                        <p class="price">R$ 109,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="605"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge primary-badge">HÍBRIDO</span>
+                        <img src="./hu.png" alt="Termogênico Híbrido">
+                        <h3>Huger Pré-Treino 320g</h3>
+                        <p class="product-desc-short">Combina o foco do pré-treino com a aceleração metabólica da
+                            queima.</p>
+                        <p class="price">R$ 159,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="606"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./picolinato.webp" alt="Picolinato de Cromo">
+                        <h3>Picolinato De Cromo 120 cápsulas</h3>
+                        <p class="product-desc-short">Suporte no controle de apetite por doces e melhora o uso da
+                            glicose.</p>
+                        <p class="price">R$ 49,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="607"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./extrato.webp" alt="Chá Verde">
+                        <h3>Extrato de Chá Verde Concentrado</h3>
+                        <p class="product-desc-short">Aumento natural da termogênese e poderoso efeito antioxidante.</p>
+                        <p class="price">R$ 79,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="608"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./carb.jpg" alt="Bloqueador de Carboidratos">
+                        <h3>Carb Blocker 90 Cápsulas</h3>
+                        <p class="product-desc-short">Reduz a absorção de carboidratos complexos. Uso estratégico.</p>
+                        <p class="price">R$ 89,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="609"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge secondary-badge">AVANÇADO</span>
+                        <img src="./hoh.avif" alt="Yohimbine HCL">
+                        <h3>Yohimbine HCL - Queima Localizada</h3>
+                        <p class="product-desc-short">Ação específica nas células de gordura mais resistentes. Uso
+                            cauteloso.</p>
+                        <p class="price">R$ 139,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="610"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="highlight-product-banner">
+            <div class="container highlight-content">
+                <div class="highlight-image">
+                    <img src="./lipo.jpg" alt="Black Max Ultra Concentrado - NEXA" class="product-large-img">
+                </div>
+                <div class="highlight-details">
+                    <span class="tagline-highlight">O MAIOR PODER DA NEXA</span>
+                    <h2>Black Max - Ultra Concentrado</h2>
+                    <p class="product-features">FÓRMULA 5X MAIS FORTE: Ignitores de Queima, Cafeína Anidra (300mg),
+                        Teacrina e Extrato de Pimenta.</p>
+                    <p class="product-detailed-desc">O Black Max é a fórmula termogênica mais extrema e concentrada já
+                        desenvolvida pela NEXA. Com ingredientes clinicamente testados, ele proporciona uma ignição
+                        metabólica imediata, foco insano e supressão de apetite. Sua ação é prolongada, garantindo
+                        queima máxima até mesmo nas áreas de gordura mais resistente. Apenas para atletas que buscam
+                        quebrar seus limites.</p>
+                    <p class="price-highlight">DE: R$ 199,90 | POR: R$ 179,90</p>
+                    <a href="carrinho.html?product=blackmax" class="call-to-action-btn buy-now-btn">COMPRAR AGORA E
+                        ACELERAR</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>Sobre a NEXA</h3>
+                <p>A NEXA é sua parceira de confiança no mundo fitness...</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Atendimento</h3>
+                <ul>
+                    <li><a href="#">Política de Troca e Devolução</a></li>
+                    <li><a href="#">FAQ - Perguntas Frequentes</a></li>
+                    <li><a href="#">Rastrear meu Pedido</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Nossa História</a></li>
+                    <li><a href="#">Seja um Parceiro</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> contato@nexagroup.com</p>
+                <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Fitness, 123 - São Paulo</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXA GROUP | Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

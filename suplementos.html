@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA | Suplementos: Ciência e Performance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="index.html" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar produtos, marcas e muito mais...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entre ou Cadastre-se</a>
+                    <a href="carrinho.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="produtos.html" class="active-nav">Categorias <i
+                                    class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="index.html#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="index.html#novidades">Lançamentos</a></li>
+                        <li><a href="index.html#mais-vendidos">Mais Vendidos</a></li>
+                        <li><a href="sobre.html">Sobre a NEXA</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="category-page-main suplementos-main">
+        <section class="category-hero-banner suplementos-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <p class="tagline">SUPLEMENTAÇÃO DE ALTA PERFORMANCE</p>
+                    <h1>Ciência Comprovada, Resultados Reais.</h1>
+                    <p>O melhor em Whey Protein, Creatina, BCAA e Vitaminas. Alcance seu próximo nível com segurança e
+                        eficácia.</p>
+                    <a href="#catalogo" class="call-to-action-btn small-btn">Descubra a Performance</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container suplementos-layout">
+
+            <aside class="filter-sidebar">
+                <h2><i class="fas fa-filter"></i> Refinar Resultados</h2>
+
+                <div class="filter-group">
+                    <h3>Tipo</h3>
+                    <label><input type="checkbox"> Whey Protein</label>
+                    <label><input type="checkbox"> Creatina</label>
+                    <label><input type="checkbox"> Pré-Treino</label>
+                    <label><input type="checkbox"> Vitaminas/Minerais</label>
+                    <label><input type="checkbox"> Termogênicos</label>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Objetivo Principal</h3>
+                    <label><input type="radio" name="objetivo"> Ganho de Massa</label>
+                    <label><input type="radio" name="objetivo"> Emagrecimento</label>
+                    <label><input type="radio" name="objetivo"> Energia e Foco</label>
+                    <label><input type="radio" name="objetivo"> Recuperação Muscular</label>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Preço</h3>
+                    <input type="range" min="0" max="500" value="500" id="price-range">
+                    <p>Até: <span id="price-value">R$ 500</span></p>
+                </div>
+
+                <button class="call-to-action-btn apply-filter-btn">Aplicar Filtros</button>
+            </aside>
+
+            <section class="suplementos-catalogo" id="catalogo">
+
+                <div class="catalog-header">
+                    <h2>Suplementos Destaque</h2>
+                    <div class="sort-options">
+                        <label for="sort">Ordenar por:</label>
+                        <select id="sort">
+                            <option value="relevancia">Relevância</option>
+                            <option value="preco-crescente">Preço: Menor para Maior</option>
+                            <option value="preco-decrescente">Preço: Maior para Menor</option>
+                            <option value="melhor-avaliado">Melhor Avaliado</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid category-grid suplementos-grid">
+
+                    <div class="product-card suplemento-card">
+                        <span class="badge hot">TOP VENDAS</span>
+                        <img src="./01-428-003-01-Premium-Idolate-900g-Chocolate-web.jpg.jpg"
+                            alt="Whey Protein Isolate">
+                        <h3>Whey Protein Isolate (900g)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-dumbbell"></i> 25g Proteína</span>
+                            <span><i class="fas fa-fire"></i> 1g Carb.</span>
+                        </div>
+                        <p class="product-desc-short">Alta pureza, rápida absorção. Ideal para pós-treino e dietas de
+                            baixo carboidrato.</p>
+                        <p class="price">R$ 189,90</p>
+                        <button class="add-to-cart-btn" data-id="301" data-name="Whey Protein Isolate (900g)"
+                            data-price="189.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <span class="badge sale">30% OFF</span>
+                        <img src="./NUTRX-CREATINE-600x600.jpg" alt="Creatina Monohidratada">
+                        <h3>Creatina Pura Monohidratada (300g)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-bolt"></i> Mais Força</span>
+                            <span><i class="fas fa-weight-hanging"></i> 0 Carb.</span>
+                        </div>
+                        <p class="product-desc-short">Aumento de força e volume muscular. Micronizada para absorção
+                            máxima.</p>
+                        <p class="old-price">R$ 119,90</p>
+                        <p class="price">R$ 83,93</p>
+                        <button class="add-to-cart-btn" data-id="302" data-name="Creatina Pura Monohidratada (300g)"
+                            data-price="83.93" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <img src="./haze-hardcore-pre-workout-growth-v4.webp" alt="Pré-Treino">
+                        <h3>Pré-Treino HAZE (Frutas Vermelhas)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-brain"></i> 200mg Cafeína</span>
+                            <span><i class="fas fa-clock"></i> Beta Alanina</span>
+                        </div>
+                        <p class="product-desc-short">Máximo foco, energia prolongada e redução da fadiga muscular.</p>
+                        <p class="price">R$ 145,00</p>
+                        <button class="add-to-cart-btn" data-id="303" data-name="Pré-Treino Focus X" data-price="145.00"
+                            data-image="https://daimagem.com/" onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <img src="./bcaa-200g-dux-limao-nossa-forma.webp" alt="BCAA e Glutamina">
+                        <h3>BCAA Powder (Pós-Treino Avançado)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-hand-holding-medical"></i> Rápida Recup.</span>
+                            <span><i class="fas fa-leaf"></i> Vegano</span>
+                        </div>
+                        <p class="product-desc-short">Diminui o catabolismo e acelera a recuperação após exercícios
+                            pesados.</p>
+                        <p class="price">R$ 95,00</p>
+                        <button class="add-to-cart-btn" data-id="304" data-name="BCAA Powder" data-price="95.00"
+                            data-image="https://daimagem.com/" onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <img src="./multi.webp" alt="Multivitamínico">
+                        <h3>Daily Active Multi (60 Cápsulas)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-shield-alt"></i> Imunidade</span>
+                            <span><i class="fas fa-sun"></i> Complexo B</span>
+                        </div>
+                        <p class="product-desc-short">Suporte diário completo para saúde geral, ossos e energia.</p>
+                        <p class="price">R$ 79,90</p>
+                        <button class="add-to-cart-btn" data-id="305" data-name="Daily Active Multi" data-price="79.90"
+                            data-image="https://daimagem.com/" onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <img src="./14294-omega-3-ultra-caps-concentrado-120-capsulas-equaliv.1737333002.png"
+                            alt="Omega 3">
+                        <h3>Omega 3 Ultra Concentrado (120 Caps)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-heart"></i> Saúde Cardio</span>
+                            <span><i class="fas fa-brain"></i> Cognição</span>
+                        </div>
+                        <p class="product-desc-short">Alto teor de EPA/DHA. Essencial para a saúde cerebral e
+                            inflamação.</p>
+                        <p class="price">R$ 109,90</p>
+                        <button class="add-to-cart-btn" data-id="306" data-name="Omega 3 Ultra Concentrado"
+                            data-price="109.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <span class="badge hot">Lançamento</span>
+                        <img src="./hot-termogenico-60-caps.webp" alt="Termogênico">
+                        <h3>HOT Termogênico (60 Comprimidos)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-bolt"></i> Acelera Metab.</span>
+                            <span><i class="fas fa-fire"></i> L-Carnitina</span>
+                        </div>
+                        <p class="product-desc-short">Potente termogênico que aumenta a energia e auxilia na queima de
+                            gordura.</p>
+                        <p class="price">R$ 169,90</p>
+                        <button class="add-to-cart-btn" data-id="307" data-name="Queimador Fat Burn Pro"
+                            data-price="169.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <img src="./colageno_verisol_com_acido_hialuronico_em_po_335_variacao_357_1_9030b99cb0c7bc524e7a07590fba6b8f.webp"
+                            alt="Colágeno">
+                        <h3>Colágeno Hidrolisado Verisol</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-magic"></i> Pele e Artic.</span>
+                            <span><i class="fas fa-seedling"></i> Vitamina C</span>
+                        </div>
+                        <p class="product-desc-short">Fórmula avançada para firmeza da pele e manutenção das
+                            articulações.</p>
+                        <p class="price">R$ 129,90</p>
+                        <button class="add-to-cart-btn" data-id="308" data-name="Colágeno Hidrolisado Verisol"
+                            data-price="129.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <img src="./8517_13242-clara-ovo-500g-albumina-maxxi-ovos_z6_638792121740365648.webp"
+                            alt="Albumina">
+                        <h3>Clara Ovo (500g)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-egg"></i> Proteína Lenta</span>
+                            <span><i class="fas fa-clock"></i> Absorção</span>
+                        </div>
+                        <p class="product-desc-short">Proteína de absorção lenta, ideal para consumo noturno ou entre
+                            refeições longas.</p>
+                        <p class="price">R$ 65,00</p>
+                        <button class="add-to-cart-btn" data-id="309" data-name="Albumina Pura NEXA" data-price="65.00"
+                            data-image="https://daimagem.com/" onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card suplemento-card">
+                        <span class="badge hot">Recomendado</span>
+                        <img src="./Captura de tela 2025-10-20 091455.png" alt="Tryptophan">
+                        <h3>L-Tryptophan (60 Cáps)</h3>
+                        <div class="nutri-info">
+                            <span><i class="fas fa-moon"></i> Qualidade do Sono</span>
+                            <span><i class="fas fa-smile"></i> Humor</span>
+                        </div>
+                        <p class="product-desc-short">Aminoácido essencial que atua na produção de Serotonina e
+                            Melatonina.</p>
+                        <p class="price">R$ 89,90</p>
+                        <button class="add-to-cart-btn" data-id="310" data-name="L-Tryptophan" data-price="89.90"
+                            data-image="https://daimagem.com/" onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>Sobre a NEXA</h3>
+                <p>A NEXA é sua parceira de confiança no mundo fitness. Oferecemos produtos de alta qualidade para
+                    impulsionar seu desempenho e bem-estar.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Atendimento</h3>
+                <ul>
+                    <li><a href="#">Política de Troca e Devolução</a></li>
+                    <li><a href="#">FAQ - Perguntas Frequentes</a></li>
+                    <li><a href="#">Rastrear meu Pedido</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Nossa História</a></li>
+                    <li><a href="#">Seja um Parceiro</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> contato@nexagroup.com</p>
+                <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Fitness, 123 - São Paulo</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXA GROUP | Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Login ou Crie sua Conta</h2>
+            <form class="login-form">
+                <label for="user-email">Email:</label>
+                <input type="email" id="user-email" name="user-email" required>
+                <label for="user-password">Senha:</label>
+                <input type="password" id="user-password" name="user-password" required>
+                <button type="submit" class="submit-btn">Entrar</button>
+                <p class="signup-link">Não tem uma conta? <a href="#">Cadastre-se</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA | Vestuário Fitness de Alta Performance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="index.html" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar produtos, marcas e muito mais...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entre ou Cadastre-se</a>
+                    <a href="carrinho.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="produtos.html" class="active-nav">Categorias <i
+                                    class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="index.html#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="index.html#novidades">Lançamentos</a></li>
+                        <li><a href="index.html#mais-vendidos">Mais Vendidos</a></li>
+                        <li><a href="sobre.html">Sobre a NEXA</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="category-page-main">
+        <section class="category-hero-banner vestuario-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <p class="tagline">LANÇAMENTO NEXA TECH</p>
+                    <h1>Vestuário Fitness: Conforto e Performance Máxima</h1>
+                    <p>Vista o poder. Supere limites. Com nossa tecnologia Dry-Fit de alta performance, você treina com
+                        conforto absoluto: o tecido inteligente afasta o suor da pele, mantendo seu corpo seco e focado
+                        do início ao fim. A Compressão Inteligente trabalha a seu favor, oferecendo suporte muscular
+                        estratégico que melhora a circulação, reduz a fadiga e acelera a recuperação — como se sua roupa
+                        fosse parte do seu time.</p>
+                    <a href="#catalogo" class="call-to-action-btn small-btn">Ver Coleção Completa</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="category-description-section">
+            <div class="container">
+                <p>Na NEXA, o Vestuário Fitness é mais que moda; é equipamento. Cada peça é desenvolvida com foco na
+                    respirabilidade, durabilidade e liberdade de movimento. Seja para treino de força, corrida ou yoga,
+                    nossa linha garante que você se sinta confiante e focado apenas no seu desempenho. Descubra a
+                    coleção de leggings de alta compressão, camisetas anti-suor e jaquetas corta-vento.</p>
+            </div>
+        </section>
+
+        <section class="category-highlights">
+            <div class="container highlight-grid">
+                <a href="#" class="highlight-item large-block block-feminino">
+                    <div class="highlight-text">
+                        <h3>Tendência Feminina: Cores da Estação</h3>
+                        <p>Leggings, tops e conjuntos com 30% OFF.</p>
+                    </div>
+                </a>
+                <a href="#" class="highlight-item small-block block-masculino">
+                    <div class="highlight-text">
+                        <h3>Linha Masculina PRO</h3>
+                        <p>Shorts de treino e regatas ultraleves.</p>
+                    </div>
+                </a>
+                <a href="#" class="highlight-item small-block block-acessorios">
+                    <div class="highlight-text">
+                        <h3>Acessórios Essenciais</h3>
+                        <p>Meias de compressão e luvas ergonômicas.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="product-catalog-section" id="catalogo">
+            <div class="container">
+                <h2>Novidades em Vestuário Fitness</h2>
+                <div class="product-grid category-grid">
+
+                    <div class="product-card">
+                        <span class="badge hot">Lançamento</span>
+                        <img src="./LEGGING.jpg" alt="Legging de Compressão">
+                        <h3>Legging Power Fit High-Waist</h3>
+                        <p class="price">R$ 179,90</p>
+                        <p class="product-desc-short">Tecido tecnológico com compressão média e zero transparência.</p>
+                        <button class="add-to-cart-btn" data-id="201" data-name="Legging Power Fit High-Waist"
+                            data-price="179.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./dry fit.jpg" alt="Camiseta Dry-Fit Masculina">
+                        <h3>Camiseta Dry-Fit Pro - Azul Marinho</h3>
+                        <p class="price">R$ 89,90</p>
+                        <p class="product-desc-short">Controle de umidade, rápida secagem. Ideal para treinos intensos.
+                        </p>
+                        <button class="add-to-cart-btn" data-id="202" data-name="Camiseta Dry-Fit Pro - Azul Marinho"
+                            data-price="89.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge sale">Promoção</span>
+                        <img src="./TOP ESPORTIVO.webp" alt="Top Esportivo">
+                        <h3>Top Esportivo Alto Suporte - Preto</h3>
+                        <p class="old-price">R$ 99,00</p>
+                        <p class="price">R$ 69,90</p>
+                        <p class="product-desc-short">Estrutura reforçada para alta sustentação e conforto.</p>
+                        <button class="add-to-cart-btn" data-id="203" data-name="Top Esportivo Alto Suporte - Preto"
+                            data-price="69.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./short treino.jpg" alt="Short de Treino">
+                        <h3>Short Duplo Layer Rápida Secagem</h3>
+                        <p class="price">R$ 119,90</p>
+                        <p class="product-desc-short">Camada interna de compressão e bolso para celular seguro.</p>
+                        <button class="add-to-cart-btn" data-id="204" data-name="Short Duplo Layer Rápida Secagem"
+                            data-price="119.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge hot">Inovação</span>
+                        <img src="./corta vento.webp" alt="Jaqueta Corta Vento">
+                        <h3>Jaqueta Corta Vento Ultra Light</h3>
+                        <p class="price">R$ 249,90</p>
+                        <p class="product-desc-short">Design dobrável no bolso, ideal para corridas externas com
+                            variações climáticas.</p>
+                        <button class="add-to-cart-btn" data-id="205" data-name="Jaqueta Corta Vento Ultra Light"
+                            data-price="249.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./meias de cop.webp" alt="Meias de Compressão">
+                        <h3>Meia de Compressão Recovery - Par</h3>
+                        <p class="price">R$ 49,90</p>
+                        <p class="product-desc-short">Ajuda na circulação e recuperação pós-treino.</p>
+                        <button class="add-to-cart-btn" data-id="206" data-name="Meia de Compressão Recovery - Par"
+                            data-price="49.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./regata.webp" alt="Regata Performance">
+                        <h3>Regata Masculina Racerback</h3>
+                        <p class="price">R$ 79,90</p>
+                        <p class="product-desc-short">Corte atlético para máxima mobilidade e ventilação.</p>
+                        <button class="add-to-cart-btn" data-id="207" data-name="Regata Masculina Racerback"
+                            data-price="79.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge hot">Mais Vendido</span>
+                        <img src="./scrunchie.webp" alt="Scrunchie Fitness">
+                        <h3>Kit 3 Scrunchies Anti-Quebra</h3>
+                        <p class="price">R$ 29,90</p>
+                        <p class="product-desc-short">Evita quebra e marcação nos cabelos durante o treino.</p>
+                        <button class="add-to-cart-btn" data-id="208" data-name="Kit 3 Scrunchies Anti-Quebra"
+                            data-price="29.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./head banmd.jpg" alt="Headband Esportivo">
+                        <h3>Headband Absorvente c/ Grip</h3>
+                        <p class="price">R$ 35,00</p>
+                        <p class="product-desc-short">Mantém o suor afastado do rosto e não escorrega.</p>
+                        <button class="add-to-cart-btn" data-id="209" data-name="Headband Absorvente c/ Grip"
+                            data-price="35.00" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge hot">Promoção</span>
+                        <img src="./moletom cropped.webp" alt="Moletom Treino">
+                        <h3>Moletom Leve Pós-Treino Cropped</h3>
+                        <p class="price">R$ 139,90</p>
+                        <p class="product-desc-short">Tecido respirável e confortável para aquecimento e descanso.</p>
+                        <button class="add-to-cart-btn" data-id="210" data-name="Moletom Leve Pós-Treino Cropped"
+                            data-price="139.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>Sobre a NEXA</h3>
+                <p>A NEXA é sua parceira de confiança no mundo fitness. Oferecemos produtos de alta qualidade para
+                    impulsionar seu desempenho e bem-estar.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Atendimento</h3>
+                <ul>
+                    <li><a href="#">Política de Troca e Devolução</a></li>
+                    <li><a href="#">FAQ - Perguntas Frequentes</a></li>
+                    <li><a href="#">Rastrear meu Pedido</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Nossa História</a></li>
+                    <li><a href="#">Seja um Parceiro</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> contato@nexagroup.com</p>
+                <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Fitness, 123 - São Paulo</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXA GROUP | Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Login ou Crie sua Conta</h2>
+            <form class="login-form">
+                <label for="user-email">Email:</label>
+                <input type="email" id="user-email" name="user-email" required>
+                <label for="user-password">Senha:</label>
+                <input type="password" id="user-password" name="user-password" required>
+                <button type="submit" class="submit-btn">Entrar</button>
+                <p class="signup-link">Não tem uma conta? <a href="#">Cadastre-se</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

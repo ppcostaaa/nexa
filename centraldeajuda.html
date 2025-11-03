@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Ajuda - NEXA Performance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="central-ajuda-nexa.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="index.html" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar produtos, marcas e muito mais...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entre ou Cadastre-se</a>
+                    <a href="carrinho.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="produtos.html">Categorias <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="index.html#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="index.html#novidades">Lançamentos</a></li>
+                        <li><a href="index.html#mais-vendidos">Mais Vendidos</a></li>
+                        <li><a href="sobre.html">Sobre a NEXA</a></li>
+                        <li><a href="nossaslojas.html">Nossas Lojas</a></li>
+                        <li><a href="centraldeajuda.html" class="active-nav">Ajuda</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="central-ajuda-main">
+
+        <section class="nexa-hero-ajuda">
+            <div class="container">
+                <h1>Olá! Como podemos te ajudar hoje?</h1>
+                <p>Encontre respostas rápidas nas categorias abaixo ou utilize a busca.</p>
+                <div class="search-bar-ajuda">
+                    <input type="text" id="searchInput"
+                        placeholder="Ex: 'rastrear pedido', 'troca de tamanho', 'boleto não compensado'">
+                    <button type="button" class="search-btn-ajuda"><i class="fas fa-search"></i> BUSCAR</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="categorias-ajuda">
+            <div class="container">
+                <h2 class="section-title-ajuda">Navegue pelas Principais Categorias</h2>
+
+                <div class="categorias-grid" id="categoriasGrid">
+
+                    <a href="#pedidos" class="categoria-card" data-keyword="rastreio pedido compra">
+                        <i class="fas fa-box-open card-icon orange-bg"></i>
+                        <h3>Meus Pedidos e Rastreio</h3>
+                        <p>Acompanhe sua compra, prazos e status de entrega.</p>
+                        <span class="acessar-link">Acessar <i class="fas fa-chevron-right"></i></span>
+                    </a>
+
+                    <a href="#pagamento" class="categoria-card" data-keyword="boleto cartao credito pix erro">
+                        <i class="fas fa-credit-card card-icon blue-bg"></i>
+                        <h3>Pagamento e Faturas</h3>
+                        <p>Dúvidas sobre formas de pagamento, parcelamento e reembolsos.</p>
+                        <span class="acessar-link">Acessar <i class="fas fa-chevron-right"></i></span>
+                    </a>
+
+                    <a href="#trocas" class="categoria-card" data-keyword="troca devolucao tamanho defeito">
+                        <i class="fas fa-undo card-icon green-bg"></i>
+                        <h3>Trocas e Devoluções</h3>
+                        <p>Como solicitar troca, devolução, ou exercer o direito de arrependimento.</p>
+                        <span class="acessar-link">Acessar <i class="fas fa-chevron-right"></i></span>
+                    </a>
+
+                    <a href="#conta" class="categoria-card" data-keyword="senha login email cadastro dados">
+                        <i class="fas fa-user-circle card-icon orange-bg"></i>
+                        <h3>Conta e Cadastro</h3>
+                        <p>Problemas com login, atualização de dados ou esquecimento de senha.</p>
+                        <span class="acessar-link">Acessar <i class="fas fa-chevron-right"></i></span>
+                    </a>
+
+                    <a href="#produtos" class="categoria-card" data-keyword="estoque produto composicao validade">
+                        <i class="fas fa-dumbbell card-icon blue-bg"></i>
+                        <h3>Informações sobre Produtos</h3>
+                        <p>Dúvidas sobre validade, composição, ou se um item voltará ao estoque.</p>
+                        <span class="acessar-link">Acessar <i class="fas fa-chevron-right"></i></span>
+                    </a>
+
+                    <a href="#faleconosco" class="categoria-card" data-keyword="faleconosco whatsapp telefone chat">
+                        <i class="fas fa-headset card-icon green-bg"></i>
+                        <h3>Fale Conosco (Canais de Atendimento)</h3>
+                        <p>Precisa de ajuda humana? Veja nossos telefones e chat online.</p>
+                        <span class="acessar-link">Acessar <i class="fas fa-chevron-right"></i></span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-ajuda">
+            <div class="container">
+                <h2 class="section-title-ajuda">Destaques - Perguntas Mais Comuns</h2>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Meu pedido está atrasado, o que devo fazer?</summary>
+                        <div class="faq-content">
+                            <p>Verifique o código de rastreio na seção **Meus Pedidos**. Se o status não atualizar em
+                                48h, **ou** o prazo final for ultrapassado, <a href="#faleconosco">entre em contato com
+                                    nossa Central</a> informando o número do pedido. <i class="fas fa-clock"></i></p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Qual o prazo para estorno após uma devolução?</summary>
+                        <div class="faq-content">
+                            <p>O prazo varia conforme a forma de pagamento:</p>
+                            <ul>
+                                <li>**Cartão de Crédito:** 1 a 2 faturas.</li>
+                                <li>**Pix/Boleto:** Até 10 dias úteis (via depósito ou Pix).</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Posso retirar o produto em uma loja física?</summary>
+                        <div class="faq-content">
+                            <p>Sim! Ao finalizar a compra, se a opção **"Retirada em Loja NEXA"** estiver disponível
+                                para o seu CEP, você poderá escolher a unidade mais próxima em <a
+                                    href="nossaslojas.html">Nossas Lojas</a>. Você será avisado quando o produto estiver
+                                pronto para retirada.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="main-footer">
+    </footer>
+
+    <div id="login-modal" class="modal">
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // ##################################################################
+        // # INTERAÇÃO EXCLUSIVA CENTRAL DE AJUDA (JAVASCRIPT)
+        // ##################################################################
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.getElementById('searchInput');
+            const categoriasGrid = document.getElementById('categoriasGrid');
+            const cards = document.querySelectorAll('.categoria-card');
+
+            // 1. Interação: Filtro Simulado de Cartões
+            // O usuário digita e os cartões que não correspondem são levemente ofuscados/diminuídos.
+            searchInput.addEventListener('input', () => {
+                const termo = searchInput.value.toLowerCase().trim();
+
+                cards.forEach(card => {
+                    const keywords = card.getAttribute('data-keyword').toLowerCase();
+                    const titulo = card.querySelector('h3').textContent.toLowerCase();
+
+                    // Verifica se o termo está nas palavras-chave ou no título
+                    const corresponde = keywords.includes(termo) || titulo.includes(termo);
+
+                    if (termo === "" || corresponde) {
+                        card.style.opacity = 1;
+                        card.style.transform = 'scale(1)';
+                    } else {
+                        // Aplica ofuscamento visual
+                        card.style.opacity = 0.3;
+                        card.style.transform = 'scale(0.98)';
+                    }
+                });
+            });
+
+            // 2. Comportamento do Botão de Busca (Opcional)
+            const searchButton = document.querySelector('.search-btn-ajuda');
+            searchButton.addEventListener('click', () => {
+                const termo = searchInput.value.trim();
+                if (termo) {
+                    // Simula a rolagem para a área onde estariam os resultados de busca
+                    document.getElementById('categoriasGrid').scrollIntoView({ behavior: 'smooth' });
+                    // Adicione aqui a lógica de busca real ou de redirecionamento
+                    console.log(`Buscando por: ${termo}`);
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

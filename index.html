@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA | Sua Força, Seu Estilo, Sua Saúde</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="#" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar produtos, marcas e muito mais...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entre ou Cadastre-se</a>
+                    <a href="./carrinho.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <!-- ABAS CATEGORIAS -->
+                        <li class="dropdown">
+                            <a href="#">Categorias <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="#novidades">Lançamentos</a></li>
+                        <li><a href="#mais-vendidos">Mais Vendidos</a></li>
+                        <li><a href="sobre.html">Sobre a NEXA</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="banner-content container">
+                <h1>Alcance o Seu Potencial Máximo com a NEXA!</h1>
+                <p>Encontre os melhores produtos fitness para sua saúde, performance e bem-estar.</p>
+                <a href="#mais-vendidos" class="call-to-action-btn">Descubra Nossos Produtos</a>
+            </div>
+        </section>
+
+        <section class="nexa-benefits">
+            <div class="container benefit-grid">
+                <div class="benefit-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Compra Segura</h3>
+                    <p>Seus dados protegidos e entrega garantida.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-truck"></i>
+                    <h3>Frete Grátis</h3>
+                    <p>Em compras acima de R$199 (verifique condições).</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Até 12x Sem Juros</h3>
+                    <p>Pague como quiser, sem pesar no bolso.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-star"></i>
+                    <h3>Melhores Marcas</h3>
+                    <p>Produtos selecionados com excelência e qualidade.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="categorias" class="category-section">
+            <div class="container">
+                <h2>Explore nossas Categorias</h2>
+                <div class="category-grid">
+                    <a href="suplementos.html" class="category-item">
+                        <img src="./splfit.webp" alt="Suplementos">
+                        <p>Suplementos</p>
+                    </a>
+                    <a href="vestuario-fitness.html" class="category-item">
+                        <img src="./vestfit.webp" alt="Vestuário Fitness">
+                        <p>Vestuário Fitness</p>
+                    </a>
+                    <a href="calçados.html" class="category-item">
+                        <img src="./calçado.jpg" alt="Calçados Esportivos">
+                        <p>Calçados Esportivos</p>
+                    </a>
+                    <a href="AcessóriosFit.html" class="category-item">
+                        <img src="./aacesfit.webp" alt="Acessórios Fitness">
+                        <p>Acessórios Fitness</p>
+                    </a>
+                    <a href="Termogênicos.html" class="category-item">
+                        <img src="./termo.webp" alt="Termogênicos">
+                        <p>Termogênicos</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="mais-vendidos" class="product-section">
+            <div class="container">
+                <h2>Mais Vendidos na NEXA</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="./th.jpg" alt="Tênis Esportivo ProFlex">
+                        <h3>Tênis Esportivo ProFlex</h3>
+                        <p class="price">R$ 299,90</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="./whey.jpg" alt="Whey Protein Isolate">
+                        <h3>Whey Protein Isolate 900g</h3>
+                        <p class="price">R$ 150,00</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="./dryfit.jpg" alt="Camiseta Dry Fit NEXA">
+                        <h3>Camiseta Dry Fit NEXA</h3>
+                        <p class="price">R$ 89,90</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="./halterajust.webp" alt="Kit Halteres Ajustáveis">
+                        <h3>Kit Halteres Ajustáveis</h3>
+                        <p class="price">R$ 250,00</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo-banner-full">
+            <div class="container banner-content">
+                <h2>⚡ Mega Oferta NEXA ⚡</h2>
+                <p>Queima de estoque: Suplementos com até 40% OFF!</p>
+                <a href="#ofertas" class="call-to-action-btn">Aproveite Agora</a>
+            </div>
+        </section>
+
+        <section id="novidades" class="product-section">
+            <div class="container">
+                <h2>Chegou na NEXA! Novidades Imperdíveis</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="./th.jpg" alt="Garrafa Térmica NEXA">
+                        <h3>Garrafa Térmica NEXA 1L</h3>
+                        <p class="price">R$ 75,00</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="./baixados.webp" alt="Kit Faixas Elásticas">
+                        <h3>Kit Faixas Elásticas C/3</h3>
+                        <p class="price">R$ 49,90</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="./anidra.webp" alt="Cafeína Anidra 200mg">
+                        <h3>Cafeína Anidra NEXA 200mg</h3>
+                        <p class="price">R$ 65,00</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="./M0V63L31A2.avif" alt="Luvas de Treino Pro">
+                        <h3>Luvas de Treino Pro</h3>
+                        <p class="price">R$ 119,90</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo-images-grid">
+            <div class="container">
+                <a href="produtos.html" class="promo-image-item">
+                    <img src="./dicas-treinos-de-forca.jpg" alt="Mulher treinando com halteres">
+                    <div class="promo-text">
+                        <h3>Treino de Força</h3>
+                        <p>Descubra nossa linha completa de equipamentos e acessórios para o seu treino.</p>
+                        <span>Ver Produtos <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <a href="suplementos.html" class="promo-image-item">
+                    <img src="./dieta-das-cores-nutricao-aplicada-a-enfermagem-1024x683.jpeg"
+                        alt="Mulher com shake de proteína">
+                    <div class="promo-text">
+                        <h3>Nutrição Essencial</h3>
+                        <p>Os melhores suplementos para otimizar sua recuperação e resultados.</p>
+                        <span>Ver Suplementos <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="ofertas" class="product-section special-offers">
+            <div class="container">
+                <h2>Ofertas Especiais e Imperdíveis!</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <span class="badge sale">30% OFF</span>
+                        <img src="./Gemini_Generated_Image_iyomr6iyomr6iyom.png" alt="Garrafa Esportiva NEXA">
+                        <h3>Garrafa Esportiva NEXA</h3>
+                        <p class="old-price">R$ 60,00</p>
+                        <p class="price">R$ 42,00</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <span class="badge new">Novo!</span>
+                        <img src="./rodadeexercicios.webp" alt="Roda de Exercícios Abdominais">
+                        <h3>Roda de Exercícios Abdominais</h3>
+                        <p class="price">R$ 89,90</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <span class="badge sale">15% OFF</span>
+                        <img src="./halter.webp" alt="Halteres Emborrachados">
+                        <h3>Par de Halteres Emborrachados 5kg</h3>
+                        <p class="old-price">R$ 180,00</p>
+                        <p class="price">R$ 153,00</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card">
+                        <span class="badge hot">🔥 Hot!</span>
+                        <img src="./bcaaa.jpg" alt="BCAA em Pó">
+                        <h3>BCAA em Pó NEXA 300g</h3>
+                        <p class="price">R$ 95,00</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="login-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>Login ou Crie sua Conta</h2>
+                <form class="login-form">
+                    <label for="user-email">Email:</label>
+                    <input type="email" id="user-email" name="user-email" required>
+                    <label for="user-password">Senha:</label>
+                    <input type="password" id="user-password" name="user-password" required>
+                    <button type="submit" class="submit-btn">Entrar</button>
+                    <p class="signup-link">Não tem uma conta? <a href="#">Cadastre-se</a></p>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>NEXA GROUP</h3>
+                <p>Sua plataforma completa para saúde, bem-estar e alta performance. Qualidade e inovação em cada
+                    produto.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Institucional</h3>
+                <ul>
+                    <li><a href="sobre.html">Sobre a NEXA</a></li>
+                    <li><a href="trabalheconosco.html">Trabalhe Conosco</a></li>
+                    <li><a href="Sustentabilidade.html">Sustentabilidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Ajuda e Suporte</h3>
+                <ul>
+                    <li><a href="centraldeajuda.html">Central de Ajuda</a></li>
+                    <li><a href="Políticadetrocas.html">Política de Trocas</a></li>
+                    <li><a href="politicadeprivacidade.html">Política de Privacidade</a></li>
+                    <li><a href="termosdeuso.html">Termos de Uso</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> atendimento@nexa.com</p>
+                <p><i class="fas fa-phone"></i> (XX) XXXX-XXXX</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua da Saúde, 123 - Fitness City</p>
+                <p>Atendimento: Seg-Sex, 9h-18h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 NEXA GROUP | Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Funcionalidade básica para o modal de login
+        var modal = document.getElementById("login-modal");
+        var btn = document.querySelector(".login-btn");
+        var span = document.getElementsByClassName("close-btn")[0];
+
+        btn.onclick = function () {
+            modal.style.display = "block";
+        }
+
+        span.onclick = function () {
+            modal.style.display = "none";
+        }
+
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

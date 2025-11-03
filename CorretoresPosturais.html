@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA | Corretores Posturais: Engenharia da Coluna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body class="clean-page-body">
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="index.html" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar corretores, suportes e ergonomia...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entrar</a>
+                    <a href="carrinho.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="produtos.html" class="active-nav">Categorias <i
+                                    class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="index.html#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="index.html#novidades">Lançamentos</a></li>
+                        <li><a href="index.html#mais-vendidos">Mais Vendidos</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="category-page-main posturais-main">
+        <section class="category-hero-banner posturais-hero-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <p class="tagline">O ALÍVIO COMEÇA AQUI.</p>
+                    <h1>CORRETORES POSTURAIS NEXA: ENGENHARIA E BEM-ESTAR DA COLUNA.</h1>
+                    <p>Foco na ergonomia avançada e suporte muscular. Soluções para dor crônica, má postura e
+                        recuperação de lesões.</p>
+                    <a href="#catalogo" class="call-to-action-btn primary-cta-btn">ESCOLHA SEU SUPORTE</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="intuitive-info-bar">
+            <div class="container intuitive-grid">
+                <div class="info-item">
+                    <i class="fas fa-chair primary-icon"></i>
+                    <h3>Ergonomia Diária</h3>
+                    <p>Corrija sua postura enquanto trabalha ou dirige.</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-dumbbell primary-icon"></i>
+                    <h3>Performance no Treino</h3>
+                    <p>Previna lesões e estabilize a lombar durante levantamentos.</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-bed primary-icon"></i>
+                    <h3>Recuperação Rápida</h3>
+                    <p>Suporte e alívio de dor para um pós-operatório ou recuperação muscular eficaz.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-catalog-section" id="catalogo">
+            <div class="container">
+                <h2>Corretores para Uso Diário e Terapia</h2>
+                <div class="product-grid posturais-grid">
+
+                    <div class="product-card">
+                        <span class="badge primary-badge">BEST SELLER</span>
+                        <img src="corretorpostural.jpg" alt="Corretor de Postura Ajustável">
+                        <h3>Smart Posture - Ajustável Unissex</h3>
+                        <p class="product-desc-short">Ideal para uso diário. Suporte lombar e dorsal com tiras
+                            reguláveis.</p>
+                        <p class="price">R$ 149,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="701"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="clavicula.webp" alt="Corretor Clavicular">
+                        <h3>Corretor Clavicular DeltaFlex</h3>
+                        <p class="product-desc-short">Foca na reeducação dos ombros e cifose. Discreto e confortável.
+                        </p>
+                        <p class="price">R$ 99,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="705"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./suportepunho.webp" alt="Suporte de Punho">
+                        <h3>Tala de Punho Ergo-Work (Par)</h3>
+                        <p class="product-desc-short">Prevenção de LER/DORT e suporte para tendinite. Uso em escritório
+                            ou treino.</p>
+                        <p class="price">R$ 69,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="706"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge secondary-badge">TECNOLOGIA</span>
+                        <img src="./magnético.webp" alt="Corretor Magnético">
+                        <h3>Corretor Magnético Bio-Align</h3>
+                        <p class="product-desc-short">Utiliza 12 imãs terapêuticos para estimular a circulação e alívio
+                            de dor.</p>
+                        <p class="price">R$ 179,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="707"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./cifose.webp" alt="Corretor de Cifose">
+                        <h3>Corretor T-Max Pro para Cifose</h3>
+                        <p class="product-desc-short">Focado em corrigir a curvatura superior (corcunda) com conforto.
+                        </p>
+                        <p class="price">R$ 135,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="710"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="split-banner-section">
+            <div class="container split-grid">
+
+                <div class="split-banner left-banner" style="background-image: url('bannersuportelombar.jpeg');">
+                    <div class="overlay">
+                        <span class="split-tag">SUPORTE LOMBAR LEVE</span>
+                        <h2>Trabalhe Sem Dor.</h2>
+                        <p>Ideal para longas horas sentado. Discreto, leve e respirável.</p>
+                        <a href="produto_smart_posture.html" class="split-cta-btn">VER MODELOS ERGONÔMICOS</a>
+                    </div>
+                </div>
+
+                <div class="split-banner right-banner" style="background-image: url('./cintasbanner.jpg');">
+                    <div class="overlay">
+                        <span class="split-tag">PROTEÇÃO MÁXIMA</span>
+                        <h2>Domine Seus Limites.</h2>
+                        <p>Cintas e faixas com hastes de compressão para alto impacto.</p>
+                        <a href="produto_cinta_pro_comfort.html" class="split-cta-btn">VER CINTAS DE PERFORMANCE</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="product-catalog-section">
+            <div class="container">
+                <h2>Corretores para Esporte e Alto Desempenho</h2>
+                <div class="product-grid posturais-grid">
+
+                    <div class="product-card">
+                        <span class="badge primary-badge">ALTA COMPRESSÃO</span>
+                        <img src="./cintalombar.webp" alt="Cinta Lombar">
+                        <h3>Cinta Lombar Pro-Comfort c/ Hastes</h3>
+                        <p class="product-desc-short">Máximo suporte para hérnia de disco e levantamento de peso.</p>
+                        <p class="price">R$ 199,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="702"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./suporte joelho.jpg" alt="Suporte de Joelho">
+                        <h3>Joelheira Neoprene Compressão</h3>
+                        <p class="product-desc-short">Apoio e compressão para estabilidade do joelho durante exercícios.
+                        </p>
+                        <p class="price">R$ 89,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="703"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge secondary-badge">RECUPERAÇÃO</span>
+                        <img src="./faixaabdomnal.webp" alt="Faixa Abdominal">
+                        <h3>Faixa Abdominal Pós-Cirúrgica/Treino</h3>
+                        <p class="product-desc-short">Ajuda a manter a pressão intra-abdominal e a estabilidade central.
+                        </p>
+                        <p class="price">R$ 119,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="704"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./suportetornozelo.webp" alt="Suporte para Tornozelo">
+                        <h3>Estabilizador de Tornozelo c/ Talas</h3>
+                        <p class="product-desc-short">Suporte máximo para entorses e recuperação. Ajuste por cadarço.
+                        </p>
+                        <p class="price">R$ 105,00</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="708"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./tração lombar.webp" alt="Cinto de Tração Lombar">
+                        <h3>Cinto de Tração Lombar Pneumático</h3>
+                        <p class="product-desc-short">Descomprime a coluna vertebral com inflação de ar. Terapia
+                            avançada.</p>
+                        <p class="price">R$ 289,90</p>
+                        <button class="add-to-cart-btn primary-btn" data-id="709"
+                            onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>Sobre a NEXA</h3>
+                <p>A NEXA é sua parceira de confiança no mundo fitness...</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Atendimento</h3>
+                <ul>
+                    <li><a href="#">Política de Troca e Devolução</a></li>
+                    <li><a href="#">FAQ - Perguntas Frequentes</a></li>
+                    <li><a href="#">Rastrear meu Pedido</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Nossa História</a></li>
+                    <li><a href="#">Seja um Parceiro</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> contato@nexagroup.com</p>
+                <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Fitness, 123 - São Paulo</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NEXA GROUP | Todos os direitos reservados</p>
+            </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

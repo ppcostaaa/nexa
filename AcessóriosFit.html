@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA | Acessórios: Soluções Essenciais para seu Treino</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="index.html" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar produtos, marcas e muito mais...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entre ou Cadastre-se</a>
+                    <a href="carrinho.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="produtos.html" class="active-nav">Categorias <i
+                                    class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="index.html#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="index.html#novidades">Lançamentos</a></li>
+                        <li><a href="index.html#mais-vendidos">Mais Vendidos</a></li>
+                        <li><a href="sobre.html">Sobre a NEXA</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="category-page-main acessorios-main">
+        <section class="category-hero-banner acessorios-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <p class="tagline">O DETALHE QUE MUDA O JOGO</p>
+                    <h1>Acessórios Essenciais: Otimize Cada Repetição.</h1>
+                    <p>De proteção a hidratação, encontre as ferramentas que transformam seu potencial em resultado.</p>
+                    <a href="#solucoes" class="call-to-action-btn small-btn">Explore as Soluções</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-nav-menu" id="solucoes">
+            <div class="container">
+                <h2>Compre por Solução</h2>
+                <div class="solution-grid">
+                    <a href="#protecao" class="solution-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Proteção e Força</h4>
+                        <p>Luvas, Cintas, Bandagens</p>
+                    </a>
+                    <a href="#hidratacao" class="solution-item">
+                        <i class="fas fa-tint"></i>
+                        <h4>Hidratação e Nutrição</h4>
+                        <p>Shakers, Garrafas Térmicas</p>
+                    </a>
+                    <a href="#recuperacao" class="solution-item">
+                        <i class="fas fa-medkit"></i>
+                        <h4>Recuperação e Mobilidade</h4>
+                        <p>Rolo de Liberação, Massageadores</p>
+                    </a>
+                    <a href="#seguranca" class="solution-item">
+                        <i class="fas fa-lock"></i>
+                        <h4>Segurança e Transporte</h4>
+                        <p>Mochilas, Pochetes, Cadeados</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-catalog-section" id="catalogo">
+            <div class="container">
+
+                <h2 class="category-heading" id="protecao"><i class="fas fa-grip-lines-vertical"></i> Proteção e Força
+                    Máxima</h2>
+                <div class="product-grid category-grid acessorios-grid">
+
+                    <div class="product-card acessorio-card">
+                        <span class="badge hot">TOP VENDAS</span>
+                        <img src="./munhe.webp" alt="Luvas de Treino">
+                        <h3>Luva de Couro Profissional c/ Munhequeira</h3>
+                        <p class="product-desc-short">Proteção total das mãos e estabilidade extra para o pulso.
+                            Essencial.</p>
+                        <p class="price">R$ 119,90</p>
+                        <button class="add-to-cart-btn" data-id="501" onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card acessorio-card">
+                        <img src="./gounod.jpg" alt="Cinto de Levantamento">
+                        <h3>Cinto de Levantamento de Peso Gounod</h3>
+                        <p class="product-desc-short">Suporte lombar rígido para levantamentos terra e agachamentos
+                            pesados.</p>
+                        <p class="price">R$ 199,90</p>
+                        <button class="add-to-cart-btn" data-id="502" onclick="addToCart(this)">Comprar</button>
+                    </div>
+                </div>
+
+                <h2 class="category-heading" id="hidratacao"><i class="fas fa-grip-lines-vertical"></i> Hidratação e
+                    Suporte Nutricional</h2>
+                <div class="product-grid category-grid acessorios-grid">
+
+                    <div class="product-card acessorio-card destaque-garrafa">
+                        <span class="badge sale">30% OFF</span>
+                        <img src="./D_NQ_NP_2X_899881-MLB95372594379_102025-F-garrafa-termica-aerolight-stanley-fast-flow-black-15l.webp"
+                            alt="Garrafa Térmica">
+                        <h3>Garrafa Térmica </h3>
+                        <p class="product-desc-short">Mantém gelado por 24h. Essencial para treinos longos e hidratação
+                            diária.</p>
+                        <p class="old-price">R$ 149,90</p>
+                        <p class="price">R$ 104,93</p>
+                        <button class="add-to-cart-btn" data-id="503" onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card acessorio-card">
+                        <img src="./D_NQ_NP_2X_757139-MLB84820708886_052025-F.webp" alt="Shaker Elétrico">
+                        <h3>Shaker Mixer Elétrico Recarregável USB</h3>
+                        <p class="product-desc-short">Mistura perfeita de proteínas e pré-treinos sem grumos. Portátil e
+                            potente.</p>
+                        <p class="price">R$ 89,90</p>
+                        <button class="add-to-cart-btn" data-id="504" onclick="addToCart(this)">Comprar</button>
+                    </div>
+                </div>
+
+                <h2 class="category-heading" id="recuperacao"><i class="fas fa-grip-lines-vertical"></i> Recuperação e
+                    Mobilidade</h2>
+                <div class="product-grid category-grid acessorios-grid">
+
+                    <div class="product-card acessorio-card">
+                        <img src="./rolo.webp" alt="Rolo de Liberação Miofascial">
+                        <h3>Rolo de Liberação Miofascial Profissional</h3>
+                        <p class="product-desc-short">Alívio de dores musculares e melhora da flexibilidade e
+                            recuperação.</p>
+                        <p class="price">R$ 79,90</p>
+                        <button class="add-to-cart-btn" data-id="505" onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card acessorio-card">
+                        <img src="./banda.webp" alt="Bandas Elásticas">
+                        <h3>Kit 5 Bandas Elásticas de Resistência</h3>
+                        <p class="product-desc-short">Ideal para aquecimento, reabilitação e treino de glúteos e pernas.
+                        </p>
+                        <p class="price">R$ 59,90</p>
+                        <button class="add-to-cart-btn" data-id="506" onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card acessorio-card">
+                        <img src="./corda.webp" alt="Corda de Pular">
+                        <h3>Corda de Pular Ajustável com Rolamento</h3>
+                        <p class="product-desc-short">Velocidade e durabilidade. Perfeita para cardio de alto impacto.
+                        </p>
+                        <p class="price">R$ 49,90</p>
+                        <button class="add-to-cart-btn" data-id="507" onclick="addToCart(this)">Comprar</button>
+                    </div>
+                </div>
+
+                <h2 class="category-heading" id="seguranca"><i class="fas fa-grip-lines-vertical"></i> Tecnologia e
+                    Transporte</h2>
+                <div class="product-grid category-grid acessorios-grid">
+
+                    <div class="product-card acessorio-card">
+                        <img src="./mochila.webp" alt="Mochila Fitness">
+                        <h3>Mochila Tática Fitness com Compartimento Úmido</h3>
+                        <p class="product-desc-short">Espaço para laptop, tênis e roupas suadas. Otimização e
+                            durabilidade.</p>
+                        <p class="price">R$ 299,90</p>
+                        <button class="add-to-cart-btn" data-id="508" onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card acessorio-card">
+                        <span class="badge sale">Lançamento</span>
+                        <img src="./BRAÇADEIRA.webp" alt="Porta Celular">
+                        <h3>Braçadeira Porta Celular Touch Screen</h3>
+                        <p class="product-desc-short">À prova de suor e ajustável. Compatível com todos os smartphones.
+                        </p>
+                        <p class="price">R$ 39,90</p>
+                        <button class="add-to-cart-btn" data-id="509" onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                    <div class="product-card acessorio-card">
+                        <img src="./TOALHA.webp" alt="Toalha Fitness">
+                        <h3>Toalha de Microfibra Rápida Secagem</h3>
+                        <p class="product-desc-short">Compacta e altamente absorvente. Ideal para levar na mochila.</p>
+                        <p class="price">R$ 29,90</p>
+                        <button class="add-to-cart-btn" data-id="510" onclick="addToCart(this)">Comprar</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-guarantee-banner">
+            <div class="container">
+                <i class="fas fa-check-circle"></i>
+                <h2>Garantia NEXA: Acessórios Certificados para Profissionais.</h2>
+                <p>Qualidade, durabilidade e desempenho comprovados em todos os nossos itens.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>Sobre a NEXA</h3>
+                <p>A NEXA é sua parceira de confiança no mundo fitness. Oferecemos produtos de alta qualidade para
+                    impulsionar seu desempenho e bem-estar.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Atendimento</h3>
+                <ul>
+                    <li><a href="#">Política de Troca e Devolução</a></li>
+                    <li><a href="#">FAQ - Perguntas Frequentes</a></li>
+                    <li><a href="#">Rastrear meu Pedido</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Nossa História</a></li>
+                    <li><a href="#">Seja um Parceiro</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> contato@nexagroup.com</p>
+                <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Fitness, 123 - São Paulo</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXA GROUP | Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Login ou Crie sua Conta</h2>
+            <form class="login-form">
+                <label for="user-email">Email:</label>
+                <input type="email" id="user-email" name="user-email" required>
+                <label for="user-password">Senha:</label>
+                <input type="password" id="user-password" name="user-password" required>
+                <button type="submit" class="submit-btn">Entrar</button>
+                <p class="signup-link">Não tem uma conta? <a href="#">Cadastre-se</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXA | Calçados Esportivos: Tecnologia de Corrida</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container header-top-content">
+                <a href="index.html" class="logo">NEXA</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar produtos, marcas e muito mais...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="#login-modal" class="login-btn"><i class="fas fa-user"></i> Entre ou Cadastre-se</a>
+                    <a href="carrinho.html" class="cart-btn"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container header-bottom-content">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="produtos.html" class="active-nav">Categorias <i
+                                    class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-menu">
+                                <a href="./produtos.html">Produtos</a>
+                                <a href="./suplementos.html">Suplementos</a>
+                                <a href="./vestuario-fitness.html">Vestuário Fitness</a>
+                                <a href="./calçados.html">Calçados Esportivos</a>
+                                <a href="./AcessóriosFit.html">Acessórios</a>
+                                <a href="./Termogênicos.html">Termogênicos</a>
+                                <a href="./CorretoresPosturais.html">Corretores Posturais</a>
+                            </div>
+                        </li>
+                        <li><a href="index.html#ofertas">Ofertas do Dia</a></li>
+                        <li><a href="index.html#novidades">Lançamentos</a></li>
+                        <li><a href="index.html#mais-vendidos">Mais Vendidos</a></li>
+                        <li><a href="sobre.html">Sobre a NEXA</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="category-page-main calcados-main">
+        <section class="category-hero-banner calcados-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <p class="tagline">TECNOLOGIA NEXA RUN</p>
+                    <h1>Domine o Asfalto: Calçados com Amortecimento de Elite.</h1>
+                    <p>Encontre o tênis perfeito para sua pisada, distância e ritmo. Inovação que impulsiona cada
+                        quilômetro.</p>
+                    <a href="#catalogo" class="call-to-action-btn small-btn">Ver Todos os Modelos</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-catalog-section" id="catalogo">
+            <div class="container">
+                <h2>Lançamentos e Melhores para Corrida</h2>
+                <div class="product-grid category-grid calcados-grid">
+
+                    <div class="product-card calcado-card">
+                        <span class="badge hot">Recorde</span>
+                        <img src="./tenis speed.webp" alt="Tênis Speed Pro">
+                        <h3>Tênis Speed Pro Zoom X</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-running"></i> Rápido</span>
+                            <span><i class="fas fa-bolt"></i> Placa Carbono</span>
+                        </div>
+                        <p class="product-desc-short">Design ultraleve com placa de carbono para máximo retorno de
+                            energia.</p>
+                        <p class="price">R$ 599,90</p>
+                        <button class="add-to-cart-btn" data-id="401" data-name="Tênis Speed Pro Ciclone X"
+                            data-price="599.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card highlight-produto">
+                        <span class="badge sale">Exclusivo NEXA</span>
+                        <img src="./1027652_Main_1880922.avif" alt="Tênis Ultra Cushion">
+                        <h3>Tênis Marathon Ultra Cushion 2.0</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-cloud"></i> Amort. Máximo</span>
+                            <span><i class="fas fa-road"></i> Longa Distância</span>
+                        </div>
+                        <p class="product-desc-short">A melhor espuma de amortecimento para maratonas e treinos longos.
+                        </p>
+                        <p class="price">R$ 449,90</p>
+                        <button class="add-to-cart-btn" data-id="402" data-name="Tênis Marathon Ultra Cushion 2.0"
+                            data-price="449.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card">
+                        <img src="./trail rustico.jpg" alt="Tênis Trail">
+                        <h3>Tênis Trail Rústico Grip Total</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-mountain"></i> Terreno Difícil</span>
+                            <span><i class="fas fa-lock"></i> Estabilidade</span>
+                        </div>
+                        <p class="product-desc-short">Solado com travas profundas e proteção extra para trilhas e
+                            montanhas.</p>
+                        <p class="price">R$ 389,90</p>
+                        <button class="add-to-cart-btn" data-id="403" data-name="Tênis Trail Rústico Grip Total"
+                            data-price="389.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card">
+                        <img src="./versatile.jpg" alt="Tênis Cross-Training">
+                        <h3>Tênis Versatile Pro Cross-Training</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-weight-hanging"></i> Força/Estab.</span>
+                            <span><i class="fas fa-square-full"></i> Solado Reto</span>
+                        </div>
+                        <p class="product-desc-short">Ideal para levantamento de peso e exercícios funcionais de alto
+                            impacto.</p>
+                        <p class="price">R$ 319,90</p>
+                        <button class="add-to-cart-btn" data-id="404" data-name="Tênis Versatile Pro Cross-Training"
+                            data-price="319.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card">
+                        <span class="badge sale">Promoção</span>
+                        <img src="./tenis casual.webp" alt="Tênis Casual Fitness">
+                        <h3>Tênis Casual Fit Comfort</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-home"></i> Uso Diário</span>
+                            <span><i class="fas fa-weight-hanging"></i> Leveza</span>
+                        </div>
+                        <p class="product-desc-short">Design moderno e discreto, perfeito para o dia a dia com conforto
+                            de treino.</p>
+                        <p class="old-price">R$ 259,90</p>
+                        <p class="price">R$ 199,90</p>
+                        <button class="add-to-cart-btn" data-id="405" data-name="Tênis Casual Fit Comfort"
+                            data-price="199.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card">
+                        <img src="./feminino fast run.jpg" alt="Tênis Feminino Performance">
+                        <h3>Tênis Feminino Elite Fast Run</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-genderless"></i> Feminino</span>
+                            <span><i class="fas fa-tachometer-alt"></i> Velocidade</span>
+                        </div>
+                        <p class="product-desc-short">Ajuste perfeito ao pé feminino, com cores vibrantes e
+                            responsividade.</p>
+                        <p class="price">R$ 349,90</p>
+                        <button class="add-to-cart-btn" data-id="406" data-name="Tênis Feminino Elite Fast Run"
+                            data-price="349.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card">
+                        <img src="./corrida.png" alt="Tênis Neutro">
+                        <h3>Tênis Daily Runner Neutro</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-ruler-horizontal"></i> Pisada Neutra</span>
+                            <span><i class="fas fa-check-circle"></i> Durabilidade</span>
+                        </div>
+                        <p class="product-desc-short">Modelo de entrada, ideal para corridas curtas e caminhadas
+                            diárias.</p>
+                        <p class="price">R$ 229,90</p>
+                        <button class="add-to-cart-btn" data-id="407" data-name="Tênis Daily Runner Neutro"
+                            data-price="229.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card">
+                        <img src="./stability.jpg" alt="Tênis Estabilidade">
+                        <h3>Tênis Stability Guide 5</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-shoe-prints"></i> Pisada Pronada</span>
+                            <span><i class="fas fa-balance-scale"></i> Suporte</span>
+                        </div>
+                        <p class="product-desc-short">Controle de pronação e suporte medial para corredores que precisam
+                            de estabilidade.</p>
+                        <p class="price">R$ 399,90</p>
+                        <button class="add-to-cart-btn" data-id="408" data-name="Tênis Stability Guide 5"
+                            data-price="399.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card">
+                        <span class="badge hot">Novo</span>
+                        <img src="./speedzone.webp" alt="Tênis Competição">
+                        <h3>Fila Racer Speedzone</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-feather-alt"></i> 150g Peso</span>
+                            <span><i class="fas fa-fire-alt"></i> Competição</span>
+                        </div>
+                        <p class="product-desc-short">Extremamente leve e responsivo, feito para quebrar recordes em
+                            curtas distâncias.</p>
+                        <p class="price">R$ 499,90</p>
+                        <button class="add-to-cart-btn" data-id="409" data-name="Tênis Racing Flat ZAP"
+                            data-price="499.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                    <div class="product-card calcado-card">
+                        <img src="./pro.avif" alt="Tênis Basquete">
+                        <h3>Tênis Street Court Pro (Basquete)</h3>
+                        <div class="tech-info">
+                            <span><i class="fas fa-basketball-ball"></i> Basquete</span>
+                            <span><i class="fas fa-shield-alt"></i> Alto Cano</span>
+                        </div>
+                        <p class="product-desc-short">Alto suporte e tração para quadras internas e externas.
+                            Estabilidade no tornozelo.</p>
+                        <p class="price">R$ 419,90</p>
+                        <button class="add-to-cart-btn" data-id="410" data-name="Tênis Street Court Pro (Basquete)"
+                            data-price="419.90" data-image="https://daimagem.com/"
+                            onclick="addToCart(this)">Adicionar</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="monoproduct-feature">
+            <div class="container feature-layout">
+                <div class="feature-text">
+                    <p class="tagline">O FUTURO DA CORRIDA</p>
+                    <h2>Conheça o Propulsor: NEXA Alpha Max 3.0</h2>
+                    <p>O Alpha Max 3.0 redefine o que é amortecimento. Sua entressola patenteada NEXA-FOAM é 40% mais
+                        leve e oferece 85% de retorno de energia, o maior da categoria. Desenvolvido em parceria com
+                        atletas profissionais, ele é o único tênis que realmente te impulsiona para frente.</p>
+                    <ul>
+                        <li><i class="fas fa-arrow-up"></i> 85% Retorno de Energia</li>
+                        <li><i class="fas fa-weight-hanging"></i> Apenas 210g</li>
+                        <li><i class="fas fa-temperature-low"></i> Cabedal Ventilado COOL-MESH</li>
+                    </ul>
+                    <a href="#" class="giant-cta-btn">SAIBA MAIS SOBRE O ALPHA MAX 3.0</a>
+                </div>
+                <div class="feature-image">
+                    <img src="./destaque 3.0.webp" alt="Tênis de corrida de alta tecnologia em destaque">
+                </div>
+            </div>
+        </section>
+
+        <section class="promo-footer-banner">
+            <div class="container">
+                <p>FRETE GRÁTIS PARA TODOS OS CALÇADOS | Aproveite a Nova Coleção!</p>
+                <a href="#catalogo" class="call-to-action-btn small-btn">COMPRE AGORA</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>Sobre a NEXA</h3>
+                <p>A NEXA é sua parceira de confiança no mundo fitness. Oferecemos produtos de alta qualidade para
+                    impulsionar seu desempenho e bem-estar.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Atendimento</h3>
+                <ul>
+                    <li><a href="#">Política de Troca e Devolução</a></li>
+                    <li><a href="#">FAQ - Perguntas Frequentes</a></li>
+                    <li><a href="#">Rastrear meu Pedido</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#">Nossa História</a></li>
+                    <li><a href="#">Seja um Parceiro</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-envelope"></i> contato@nexagroup.com</p>
+                <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Fitness, 123 - São Paulo</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 NEXA GROUP | Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Login ou Crie sua Conta</h2>
+            <form class="login-form">
+                <label for="user-email">Email:</label>
+                <input type="email" id="user-email" name="user-email" required>
+                <label for="user-password">Senha:</label>
+                <input type="password" id="user-password" name="user-password" required>
+                <button type="submit" class="submit-btn">Entrar</button>
+                <p class="signup-link">Não tem uma conta? <a href="#">Cadastre-se</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
